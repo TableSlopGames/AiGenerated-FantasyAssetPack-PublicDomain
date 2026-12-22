@@ -1,0 +1,1 @@
+.\publish.ps1 -Version "v0.0.1" -Description "Initial release. Fantasy assets cc0 rights. Gemini 2d Asset Generation, Astra 6.3 and Luna 6 3d Generation through Blender MCP"

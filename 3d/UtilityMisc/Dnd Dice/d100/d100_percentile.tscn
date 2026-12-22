@@ -1,0 +1,181 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="d100_percentile.glb" id="1_die"]
+[ext_resource type="Script" path="../roll.gd" id="2_driver"]
+
+[sub_resource type="Animation" id="Animation_00"]
+resource_name = "Roll 00"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(1, 0, 0, 0, -1, 0, 0, 0, -1)
+
+[sub_resource type="Animation" id="Animation_10"]
+resource_name = "Roll 10"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.3090169944, -0.7864538383, -0.53478861, 0.7864538383, 0.52750068, -0.3212995376, 0.53478861, -0.3212995376, 0.7815163144)
+
+[sub_resource type="Animation" id="Animation_20"]
+resource_name = "Roll 20"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.8090169944, -0.4860552026, -0.3305175378, -0.4860552026, 0.2370192795, 0.8411731101, -0.3305175378, 0.8411731101, -0.4280022851)
+
+[sub_resource type="Animation" id="Animation_30"]
+resource_name = "Roll 30"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.8090169944, 0.4860552026, 0.3305175378, -0.4860552026, -0.2370192795, -0.8411731101, -0.3305175378, -0.8411731101, 0.4280022851)
+
+[sub_resource type="Animation" id="Animation_40"]
+resource_name = "Roll 40"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.3090169944, 0.7864538383, 0.53478861, 0.7864538383, -0.52750068, 0.3212995376, 0.53478861, 0.3212995376, -0.7815163144)
+
+[sub_resource type="Animation" id="Animation_50"]
+resource_name = "Roll 50"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.3090169944, 0.7864538383, 0.53478861, -0.7864538383, 0.52750068, -0.3212995376, -0.53478861, -0.3212995376, 0.7815163144)
+
+[sub_resource type="Animation" id="Animation_60"]
+resource_name = "Roll 60"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.8090169944, 0.4860552026, 0.3305175378, 0.4860552026, 0.2370192795, 0.8411731101, 0.3305175378, 0.8411731101, -0.4280022851)
+
+[sub_resource type="Animation" id="Animation_70"]
+resource_name = "Roll 70"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.8090169944, -0.4860552026, -0.3305175378, 0.4860552026, -0.2370192795, -0.8411731101, 0.3305175378, -0.8411731101, 0.4280022851)
+
+[sub_resource type="Animation" id="Animation_80"]
+resource_name = "Roll 80"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.3090169944, -0.7864538383, -0.53478861, -0.7864538383, -0.52750068, 0.3212995376, -0.53478861, 0.3212995376, -0.7815163144)
+
+[sub_resource type="Animation" id="Animation_90"]
+resource_name = "Roll 90"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rolls"]
+_data = {
+&"Roll 00": SubResource("Animation_00"),
+&"Roll 10": SubResource("Animation_10"),
+&"Roll 20": SubResource("Animation_20"),
+&"Roll 30": SubResource("Animation_30"),
+&"Roll 40": SubResource("Animation_40"),
+&"Roll 50": SubResource("Animation_50"),
+&"Roll 60": SubResource("Animation_60"),
+&"Roll 70": SubResource("Animation_70"),
+&"Roll 80": SubResource("Animation_80"),
+&"Roll 90": SubResource("Animation_90")
+}
+
+[node name="d100_percentile" type="Node3D"]
+
+[node name="d100_percentile" parent="." instance=ExtResource("1_die")]
+position = Vector3(0, 0.008, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("AnimationLibrary_rolls")}
+script = ExtResource("2_driver")
+_display_path = NodePath("../d100_percentile")
+_radius = 0.008
+_edge_radius = 0.00048
+_corners = PackedVector3Array(0, -0.00752, 0.01105882353, -0.005909584732, -0.00752, -0.00340623182, 0.005909584732, -0.00752, -0.00340623182, 0, -0.00752, -0.00682096818, -0.009561908956, 0.001775231191, 0.00291452539, -0.009561908956, -0.001775231191, -0.00291452539, 0, 0.00752, 0.00682096818, -0.005909584732, 0.00752, 0.00340623182, 0.009561908956, 0.001775231191, 0.00291452539, 0.005909584732, 0.00752, 0.00340623182, 0.009561908956, -0.001775231191, -0.00291452539, 0, 0.00752, -0.01105882353)

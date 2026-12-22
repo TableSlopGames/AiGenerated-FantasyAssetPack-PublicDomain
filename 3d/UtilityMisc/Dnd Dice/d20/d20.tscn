@@ -1,0 +1,341 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="d20.glb" id="1_die"]
+[ext_resource type="Script" path="../roll.gd" id="2_driver"]
+
+[sub_resource type="Animation" id="Animation_1"]
+resource_name = "Roll 1"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.5, 0, 0.8660254038, 0, -1, 0, 0.8660254038, 0, 0.5)
+
+[sub_resource type="Animation" id="Animation_2"]
+resource_name = "Roll 2"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.3090169944, -0.5773502692, -0.7557613141, 0.5773502692, 0.7453559925, -0.3333333333, 0.7557613141, -0.3333333333, 0.5636610019)
+
+[sub_resource type="Animation" id="Animation_3"]
+resource_name = "Roll 3"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.8090169944, -0.5773502692, 0.1102640897, -0.3568220898, -0.3333333333, 0.8726779962, -0.4670861795, -0.7453559925, -0.475683661)
+
+[sub_resource type="Animation" id="Animation_4"]
+resource_name = "Roll 4"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.8090169944, -0.3568220898, -0.4670861795, 0.5773502692, 0.3333333333, 0.7453559925, -0.1102640897, -0.8726779962, 0.475683661)
+
+[sub_resource type="Animation" id="Animation_5"]
+resource_name = "Roll 5"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.3090169944, -0.5773502692, -0.7557613141, 0.934172359, -0.3333333333, -0.1273220038, -0.1784110449, -0.7453559925, 0.6423503277)
+
+[sub_resource type="Animation" id="Animation_6"]
+resource_name = "Roll 6"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.8090169944, 0.3568220898, 0.4670861795, -0.5773502692, 0.3333333333, 0.7453559925, 0.1102640897, -0.8726779962, 0.475683661)
+
+[sub_resource type="Animation" id="Animation_7"]
+resource_name = "Roll 7"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-1, 0, 0, 0, -0.7453559925, -0.6666666667, 0, -0.6666666667, 0.7453559925)
+
+[sub_resource type="Animation" id="Animation_8"]
+resource_name = "Roll 8"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.3090169944, 0.5773502692, 0.7557613141, -0.5773502692, 0.7453559925, -0.3333333333, -0.7557613141, -0.3333333333, 0.5636610019)
+
+[sub_resource type="Animation" id="Animation_9"]
+resource_name = "Roll 9"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.3090169944, 0.5773502692, 0.7557613141, -0.934172359, -0.3333333333, -0.1273220038, 0.1784110449, -0.7453559925, 0.6423503277)
+
+[sub_resource type="Animation" id="Animation_10"]
+resource_name = "Roll 10"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.8090169944, 0.3568220898, 0.4670861795, -0.3568220898, 0.3333333333, -0.8726779962, -0.4670861795, -0.8726779962, -0.1423503277)
+
+[sub_resource type="Animation" id="Animation_11"]
+resource_name = "Roll 11"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.8090169944, 0.5773502692, -0.1102640897, 0.3568220898, -0.3333333333, 0.8726779962, 0.4670861795, -0.7453559925, -0.475683661)
+
+[sub_resource type="Animation" id="Animation_12"]
+resource_name = "Roll 12"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0, 0.3568220898, -0.934172359, 0.934172359, 0.3333333333, 0.1273220038, 0.3568220898, -0.8726779962, -0.3333333333)
+
+[sub_resource type="Animation" id="Animation_13"]
+resource_name = "Roll 13"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.5, 0, -0.8660254038, 0.5773502692, -0.7453559925, 0.3333333333, -0.6454972244, -0.6666666667, -0.3726779962)
+
+[sub_resource type="Animation" id="Animation_14"]
+resource_name = "Roll 14"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.5, -0.5773502692, 0.6454972244, 0, 0.7453559925, 0.6666666667, -0.8660254038, -0.3333333333, 0.3726779962)
+
+[sub_resource type="Animation" id="Animation_15"]
+resource_name = "Roll 15"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.5, 0.5773502692, -0.6454972244, 0.5773502692, -0.3333333333, -0.7453559925, -0.6454972244, -0.7453559925, -0.1666666667)
+
+[sub_resource type="Animation" id="Animation_16"]
+resource_name = "Roll 16"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0, -0.3568220898, 0.934172359, -0.934172359, 0.3333333333, 0.1273220038, -0.3568220898, -0.8726779962, -0.3333333333)
+
+[sub_resource type="Animation" id="Animation_17"]
+resource_name = "Roll 17"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.5, -0.5773502692, 0.6454972244, -0.5773502692, -0.3333333333, -0.7453559925, 0.6454972244, -0.7453559925, -0.1666666667)
+
+[sub_resource type="Animation" id="Animation_18"]
+resource_name = "Roll 18"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(-0.8090169944, -0.3568220898, -0.4670861795, 0.3568220898, 0.3333333333, -0.8726779962, 0.4670861795, -0.8726779962, -0.1423503277)
+
+[sub_resource type="Animation" id="Animation_19"]
+resource_name = "Roll 19"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(0.5, 0, 0.8660254038, -0.5773502692, -0.7453559925, 0.3333333333, 0.6454972244, -0.6666666667, -0.3726779962)
+
+[sub_resource type="Animation" id="Animation_20"]
+resource_name = "Roll 20"
+length = 1.15
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimationPlayer:_phase")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+metadata/_landing = Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rolls"]
+_data = {
+&"Roll 1": SubResource("Animation_1"),
+&"Roll 2": SubResource("Animation_2"),
+&"Roll 3": SubResource("Animation_3"),
+&"Roll 4": SubResource("Animation_4"),
+&"Roll 5": SubResource("Animation_5"),
+&"Roll 6": SubResource("Animation_6"),
+&"Roll 7": SubResource("Animation_7"),
+&"Roll 8": SubResource("Animation_8"),
+&"Roll 9": SubResource("Animation_9"),
+&"Roll 10": SubResource("Animation_10"),
+&"Roll 11": SubResource("Animation_11"),
+&"Roll 12": SubResource("Animation_12"),
+&"Roll 13": SubResource("Animation_13"),
+&"Roll 14": SubResource("Animation_14"),
+&"Roll 15": SubResource("Animation_15"),
+&"Roll 16": SubResource("Animation_16"),
+&"Roll 17": SubResource("Animation_17"),
+&"Roll 18": SubResource("Animation_18"),
+&"Roll 19": SubResource("Animation_19"),
+&"Roll 20": SubResource("Animation_20")
+}
+
+[node name="d20" type="Node3D"]
+
+[node name="d20" parent="." instance=ExtResource("1_die")]
+position = Vector3(0, 0.01, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("AnimationLibrary_rolls")}
+script = ExtResource("2_driver")
+_display_path = NodePath("../d20")
+_radius = 0.01
+_edge_radius = 0.00059
+_corners = PackedVector3Array(0.006225510505, 0.00941, 0.003594300166, 0, 0.00941, -0.007188600332, -0.006225510505, 0.00941, 0.003594300166, 0.01007308759, -0.002221399668, 0.005815699834, 0, 0.002221399668, 0.01163139967, -0.01007308759, -0.002221399668, 0.005815699834, -0.006225510505, -0.00941, -0.003594300166, 0, -0.00941, 0.007188600332, -0.01007308759, 0.002221399668, -0.005815699834, 0, -0.002221399668, -0.01163139967, 0.006225510505, -0.00941, -0.003594300166, 0.01007308759, 0.002221399668, -0.005815699834)
