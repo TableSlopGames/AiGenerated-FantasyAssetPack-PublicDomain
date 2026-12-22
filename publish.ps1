@@ -10,7 +10,7 @@ $RemoteUrl = "https://TableSlopGames@github.com/TableSlopGames/AiGenerated-Fanta
 
 # Per-repo identity (local to THIS repo only; does not change your global/other account)
 $AuthorName  = "TableSlopGames"                 # <-- dev account display name
-$AuthorEmail = "YOUR_TABLESLOPGAMES_EMAIL_HERE" # <-- dev account email
+$AuthorEmail = "https://www.facebook.com/profile.php?id=61590648846396" # <-- dev account email
 
 Set-Location $Repo
 
